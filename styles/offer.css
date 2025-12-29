@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image:url(../images/offer_background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: #003580;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.offer-section {
+    background-color: #fff;
+    margin: 1.5rem auto;
+    padding: 1rem;
+    max-width: 800px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    opacity: 0.9;
+}
+.offer-section:hover{
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.2);
+    transform: scale(1.02);
+    opacity: 1.5;
+}
+
+.offer {
+    border-bottom: 1px solid #ddd;
+    padding: 1rem 0;
+}
+
+.offer:last-child {
+    border-bottom: none;
+}
+
+.offer h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #003580;
+}
+
+.offer p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    color: #555;
+}
+
+button {
+    background-color: #ff6f00;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
+
+footer {
+    background-color: #003580;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}

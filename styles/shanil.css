@@ -1,0 +1,291 @@
+.login-container {
+    display: flex;
+    height: 100vh;
+    
+}
+
+.login-column {
+    display: flex;
+    flex: 2;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    
+   
+}
+
+.image-column{
+    flex: 1;
+    display: flex;
+    background-image: url('src\images\login-register.png');
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-size: cover;
+    background-repeat: no-repeat;  
+}
+
+.overlay{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(2, 2, 2, 0.74);
+    height: 100%;
+    width: 100%;
+}
+
+.logreg{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.logform{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.loghead2{
+    font-size: 28px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.loghead1{
+    font-size: 40px;
+    font-weight: 600;
+ 
+}
+
+.lable{
+    font-size:16px ;
+    font-weight: 300;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+input[type="text"],input[type="password"]{
+    padding: 8px;
+    border: 1px solid #b8b8b8;
+    background-color: white;
+    border-radius: 25px;
+    margin-bottom: 15px;
+}
+
+input[type="submit"]{
+    width: 30%;
+    
+    margin-top: 10px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-radius: 25px;
+    border: 1px solid blue;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+input[type="submit"]:hover{
+    background-color: white;
+    color: blue;
+    transform: scale(1.1);
+}
+
+#error-message {
+    margin-top: 10px;
+    color: red;
+}
+
+.password{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inptpass{
+    display: flex;
+    flex: 3;
+}
+
+#toggle-password {
+    background: none;
+    border: none;
+    position: absolute;
+    right: 10px;
+    bottom: 20px;
+    cursor: pointer;
+    color: #333;
+}
+
+#toggle-password i {
+    font-size: 1.2em;
+}
+
+
+.reghead{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    align-self: center;
+}
+
+.regbtn{
+    width: 30%;
+    align-self: center;
+    margin-top: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-radius: 25px;
+    border: 1px solid #ffffff;
+    background-color: rgb(255, 255, 255);
+    color: blue;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.regbtn:hover{
+    background-color: blue;
+    color: white;
+    transform: scale(1.1);
+}
+
+.regpara{
+    color: white;
+    font-size: 16px;
+    margin-top: -12px;
+}
+
+.logfgtpw{
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 5px;
+    padding-bottom: 8px;
+}
+
+.logfgtpw:hover{
+    color: blue;
+    text-decoration: underline;
+}
+
+.flightdtlhero{
+    background-image: url(../images/flight.jpeg);
+    height: 80vh;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.overlay2{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(2, 2, 2, 0.514);
+    height: 100%;
+    width: 100%;
+}
+
+.flightdtlctnt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.fdhead{
+    font-size: 40px;
+    color: white;
+    text-align: center;
+}
+
+.fdpara{
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    margin-top: -18px;
+}
+
+
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.flight-table {
+    width:100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    padding:20px;
+    
+
+}
+
+.flight-table th, .flight-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+}
+
+.flight-table th {
+    background-color: #90adff;
+    color: white;
+    text-transform: uppercase;
+}
+
+.flight-table tr {
+    background-color: #f9f9f9;
+}
+
+.flight-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.book-btn {
+    text-decoration: none;
+    background-color: #4c77af;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.book-btn:hover {
+    background-color: #0b006d;
+}
+
+.terms {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 12, 173, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.terms-section h2 {
+    color: #0b00aa;
+    margin-top: 20px;
+}
+
+.terms-section p {
+    color: #555;
+    line-height: 1.6;
+}

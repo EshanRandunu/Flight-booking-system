@@ -1,0 +1,120 @@
+.raccount{
+	text-align:center;
+}
+
+.d1a{
+	height:400px;
+	display:flex;
+	flex-direction:row;
+	position: relative;
+}
+
+.d1a1{
+	flex-grow:2;
+}
+
+.d1a2{
+	flex-grow:1;
+}
+
+.input {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #555;
+  outline: none;
+  margin-left:25px;
+}
+
+.input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.button1 {
+  font-size: 15px;
+  display: inline-block;
+  outline: 0;
+  border: 0;
+  cursor: pointer;
+  will-change: box-shadow,transform;
+  background: radial-gradient( 100% 100% at 100% 0%, #89E5FF 0%, #5468FF 100% );
+  box-shadow: 0px 0.01em 0.01em rgb(45 35 66 / 40%), 0px 0.3em 0.7em -0.01em rgb(45 35 66 / 30%), inset 0px -0.01em 0px rgb(58 65 111 / 50%);
+  padding: 0 2em;
+  border-radius: 0.3em;
+  color: #fff;
+  height: 2.6em;
+  text-shadow: 0 1px 0 rgb(0 0 0 / 40%);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  margin-left:35px;
+}
+
+.button1:hover {
+  box-shadow: 0px 0.1em 0.2em rgb(45 35 66 / 40%), 0px 0.4em 0.7em -0.1em rgb(45 35 66 / 30%), inset 0px -0.1em 0px #3c4fe0;
+  transform: translateY(-0.1em);
+}
+
+.button1:active {
+  box-shadow: inset 0px 0.1em 0.6em #3c4fe0;
+  transform: translateY(0em);
+}
+
+
+.img11{
+  width:300px;
+  border-radius:100%;
+}
+
+
+.service1 {
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+}
+
+.a1{
+    flex-grow: 1;
+}
+
+.a2{
+    flex-grow: 1;
+}
+
+.q1{
+    margin-left: 25px;
+    color: black;
+}
+
+
+
+
+.a2 {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.img1 {
+    width: 200px;
+    height: 200px;
+    margin: 3px;
+    border: 5px solid #fefae0;
+    transition-duration: 1s;
+}
+
+.img1:hover {
+    border: 5px solid #fff;
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+    -webkit-filter: none;
+    filter: none;
+}
+
+.serverimg {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
